@@ -43,4 +43,24 @@ This command is to set up self assignable roles to your server members, for exam
 
 ---
 
+## Permission Levels
+
+Kanna's commands work around permissions, basically every command has it's permission level, if your permission level on that server is higher or equal than the needed level you can use it, else you will not be able to... Here are the levels:
+
+* Level 0: Everyone
+
+* Level 1: Dragon Tamer - Having a role assigned to you called Dragon Tamer
+    * This gives access to Quiz commands + previous
+
+* Level 2: Human Tamer - Having `Manage Server` permission or `Ban Members` + `Kick Members`
+    * This give access to Settings and Mod commands + previous
+
+* Level 3: Trusted Users - Kanna Staffs
+    * Access to Unique commands (Not all) + previous
+
+* Level 4: Developers - Lead developers of Kanna
+    * Access to all commands
+
+---
+
 ### If you still have any question, feel free to open an Issue or ask directly on the Official Server!
