@@ -1,6 +1,6 @@
 # Getting Started (version 4.1.0)
 
-The first thing you should do after adding **Kanna** is setting up her settings, you can do `k!help settings` to see all the Settings commands.
+The first thing you should do after adding **Kanna** is setting up her settings, you can do `k!help settings` to see all the **Settings commands**.
 
 ### Levelup
 
