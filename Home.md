@@ -1,10 +1,10 @@
 # Welcome to the Wiki of **Kanna Kobayashi!**
 
-Here you will find everything you need to start using Kanna! If you are here as a Developer, wanting to see how she works, I am sorry, but we do not have a wiki for developers, _yet_ (and it is not sure if it will have one day).
+Here you will find everything you need to start using Kanna! If you are here as a Developer, wanting to see how she works, I am sorry, but we do not have a wiki for developers, _yet_ (And it is not sure if it will have one day).
 
 ## Support
 
-If you have any remaining question after reading the Wiki, open an [Issue](https://github.com/TheDragonProject/Kanna-Kobayashi/issues) or ask on the support channel on the [Official Server](https://discord.gg/uBdXdE9)!
+If you have any remaining question after reading the Wiki, open an [Issue](https://github.com/TheDragonProject/Kanna-Kobayashi/issues) or ask on the support channel in the [Official Server](https://discord.gg/uBdXdE9)!
 
 ## F.A.Q.
 
