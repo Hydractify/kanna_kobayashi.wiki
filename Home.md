@@ -8,14 +8,20 @@ If you have any remaining question after reading the Wiki, open an [Issue](https
 
 ## F.A.Q.
 
-### How do I earn coins?
+### Where did my coins go?
 
-You can earn coins in three different ways, first one being the `daily` command, by doing `k!daily` every 24h you will receive an amount of coins. The second way requires you to use the commands, yes, you can earn coins by simply using the bot! The third way, which is the most risky but the easiest way to get high amounts of coins is using the `gamble` command, you can do `k!gamble 100` and you will gamble 100 coins.
+The economy system was implemented when we released version 4.1 back in the beginning of 2018, it was added for collecting data and feedback on the system, as of today it is not around anymore as it was broken and lacking on features, however, it will be back soon and better than ever.
 
 ---
 
 ### What is Kanna's prefix?
 
 Kanna has 3 default prefixes, the first one being `k!<command>`, the second is `kanna <command>` and the third one is `@Kanna Kobayashi#5685 <command>` but you can also have a configurable prefix, using the `prefix` command, for example, `k!prefix "loli "` and then you'll be able to do `loli ping` for example to use the `ping` command!
+
+---
+
+### Why am I level 1? I had a higher level before!
+
+Every year the levels will be reset to give people opportunity to be in the leader board, this can be changed to every 6 months, if you want to keep updated join our Discord server (https://hydractify.org/discord) or/and follows us in Twitter (https://twitter.com/hydractify)!
 
 ---
