@@ -27,7 +27,7 @@ To set-up a "Welcome" and "Farewell" message, you first need to choose a channel
 
 After having a notification channel, all you need to do is set up the messages with the commands `k!welcome` and `k!farewell`, examples:
 
-- `k!welcome {{member}}, welcome to the server!` ("@WizardLink#5679, welcome to the server!")
+- `k!welcome {{member}}, welcome to {{server}}!` ("@WizardLink#5679, welcome to **The Dragon Cult**!")
 - `k!farewell {{member}} has left the server...` ("**WizardLink#5679** has left the server...")
 
 > If you want to remove the message, do it by using `k!welcome remove` or `k!farewell remove`.
