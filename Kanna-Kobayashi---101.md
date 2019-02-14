@@ -21,9 +21,16 @@ This command is to set up self assignable roles to your server members, for exam
 
 ---
 
-### Notif-Channel
+### Welcome/Farewell messages
 
-     Under Development
+To set-up a "Welcome" and "Farewell" message, you first need to choose a channel for these messages to be sent to, using the command `k!notif`, for example by doing `k!notif general`.
+
+After having a notification channel, all you need to do is set up the messages with the commands `k!welcome` and `k!farewell`, examples:
+
+- `k!welcome {{member}}, welcome to the server!` ("@WizardLink#5679, welcome to the server!")
+- `k!farewell {{member}} has left the server...` ("**WizardLink#5679** has left the server...")
+
+> If you want to remove the message, do it by using `k!welcome remove` or `k!farewell remove`.
 
 --- 
 
